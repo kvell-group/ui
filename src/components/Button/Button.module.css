@@ -54,7 +54,7 @@
     --button-bg: var(--color-background-button-primary);
     --button-hover: var(--color-background-button-primary-hover);
     --button-color: var(--color-text-base-inverted);
-    --button-icon-color: var(--color-icon-base-inverted);
+    --button-icon-color: var(--button-color);
     box-shadow: var(--mantine-shadow-xs);
 
     &:focus-visible {
